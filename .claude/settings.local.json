@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -X PUT http://localhost:8000/api/users/me -H 'Content-Type: application/json' -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiZXhwIjoxNzc4ODQwMTUwfQ.JJRA1TzfHVPEIfA9BMUFsX6sW6zZgOz6cMZiPgx5FLk' -d '{\"target_school\":\"清华大学\",\"target_major\":\"计算机科学与技术\",\"exam_date\":\"2026-12-20\",\"prep_start_date\":\"2026-03-01\"}')",
+      "Bash(python -m json.tool)"
+    ]
+  }
+}
